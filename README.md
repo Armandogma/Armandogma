@@ -3,133 +3,146 @@
   <img src="capturas/portada.webp" width="100%" alt="Luis Armando Guadarrama Osorio, ingeniero en Sistemas Computacionales">
 </picture>
 
-Desarrollo aplicaciones web, desde juegos educativos hasta sistemas de monitoreo eléctrico. Formo parte de **Morphorz** y colaboré en el Laboratorio de Inteligencia Artificial del **ITSM**.
+Soy desarrollador **full-stack** y formo parte de **Morphorz**. Uso Python y JavaScript para crear aplicaciones web, desde juegos educativos hasta paneles de consumo eléctrico en tiempo real.
 
-[Portafolio](https://portafolio-armando-gma.vercel.app/) · [Colaboraciones](#user-content-colaboraciones) · [Investigación](#user-content-investigación-y-datos)
+[Portafolio](https://portafolio-armando-gma.vercel.app/) · [Contacto](https://portafolio-armando-gma.vercel.app/#contacto)
 
-## Sitios en Vercel
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://te-dy-aprende.vercel.app/"><img src="capturas/tedy.webp" width="100%" alt="Inicio de TeDyAprende para familias y escuelas"></a><br>
-      <strong><a href="https://te-dy-aprende.vercel.app/">TeDyAprende</a></strong><br>
-      Juegos de atención, memoria y números con Chispas. Incluye reportes para familias y docentes.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://morphorz-evo-solutions.com/"><img src="capturas/morphorz.webp" width="100%" alt="Sitio del estudio con su emblema cromado en 3D"></a><br>
-      <strong><a href="https://morphorz-evo-solutions.com/">Morphorz Evo Solutions</a></strong><br>
-      La web de nuestro estudio presenta los proyectos del equipo con escenas interactivas en Three.js.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://taxis-seguros-avandaro.vercel.app/"><img src="capturas/avandaro.webp" width="100%" alt="Vista ilustrada de Valle de Bravo en la web de taxis"></a><br>
-      <strong><a href="https://taxis-seguros-avandaro.vercel.app/">Taxis Seguros Avándaro</a></strong><br>
-      Consulta de cobertura y solicitud de traslados en Valle de Bravo y Avándaro.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://portafolio-armando-gma.vercel.app/#proyectos"><img src="capturas/portafolio.webp" width="100%" alt="Página de Luis Armando con su trayectoria profesional"></a><br>
-      <strong><a href="https://portafolio-armando-gma.vercel.app/#proyectos">Portafolio personal</a></strong><br>
-      Mi trayectoria y mis proyectos en una línea de tiempo con filtros y capturas ampliables.
-    </td>
-  </tr>
-</table>
-
-### Archivo del Dr. José Alberto Gaytán García
-
-Dos demos del mismo archivo biográfico. Puedes comparar cómo cambia la lectura de su trayectoria y sus publicaciones con cada diseño.
+## Proyectos y colaboraciones
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://demos-dr-jose.vercel.app/"><img src="capturas/jose.webp" width="100%" alt="Diseño de la biografía en azul con tipografía de gran formato"></a><br>
-      <strong><a href="https://demos-dr-jose.vercel.app/">Versión azul</a></strong>
+      <a href="capturas/tedy.webp"><img src="capturas/tedy.webp" width="100%" alt="Juegos y acceso para familias y escuelas en TeDyAprende"></a><br>
+      <strong>TeDyAprende</strong><br>
+      Creé juegos educativos con narración y un panel en Flask. Los reportes en PDF permiten a familias y docentes seguir el avance de cada niño.<br>
+      <a href="https://te-dy-aprende.vercel.app/">Ver sitio</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://demos-dr-jose-qjl7.vercel.app/"><img src="capturas/editorial.webp" width="100%" alt="Propuesta editorial con retrato sobre fondo grafito"></a><br>
-      <strong><a href="https://demos-dr-jose-qjl7.vercel.app/">Versión grafito</a></strong>
+      <a href="capturas/morphorz.webp"><img src="capturas/morphorz.webp" width="100%" alt="Emblema tridimensional del estudio Morphorz"></a><br>
+      <strong>Morphorz Evo Solutions</strong><br>
+      Con mi equipo integré escenas 3D en Next.js con Three.js para presentar los proyectos del estudio al recorrer la página.<br>
+      <a href="https://morphorz-evo-solutions.com/">Ver sitio</a>
     </td>
   </tr>
 </table>
 
-## Colaboraciones
-
-### Proyectos con Gareth99
-
 <table>
   <tr>
-    <td width="32%"><a href="capturas/dermascan2.webp"><img src="capturas/dermascan2.webp" width="100%" alt="Portada de DermaScan 2.0"></a></td>
-    <td><strong>DermaScan 2.0</strong><br>
-    Prototipo académico que combina una imagen de la piel con antecedentes del perfil. Ofrece orientación para una consulta dermatológica y no sustituye el diagnóstico médico.</td>
+    <td width="34%"><a href="capturas/wattsense.webp"><img src="capturas/wattsense.webp" width="100%" alt="Panel con lecturas eléctricas y evolución del consumo"></a></td>
+    <td>
+      <strong>WattSense</strong><br>
+      Conecté un ESP32 a un panel en Flask mediante WebSockets para mostrar el consumo eléctrico en tiempo real y comparar lecturas históricas.<br>
+      <a href="https://github.com/Armandogma/wattsense">Repositorio</a> · <a href="https://portafolio-armando-gma.vercel.app/files/wattsense-presentacion.pptx">Presentación</a>
+    </td>
   </tr>
   <tr>
-    <td width="32%"><a href="capturas/project-ecommerce.webp"><img src="capturas/project-ecommerce.webp" width="100%" alt="Panel de inventario con productos de ejemplo"></a></td>
-    <td><strong>Project-Ecommerce</strong><br>
-    Panel en PHP y MariaDB para registrar productos, editar precios y detectar qué artículos necesitan reposición. La imagen usa datos de prueba.</td>
+    <td width="34%"><a href="capturas/memla-ml.webp"><img src="capturas/memla-ml.webp" width="100%" alt="Fases de un experimento en MEMLA"></a></td>
+    <td>
+      <strong>MEMLA · Laboratorio de IA del ITSM</strong><br>
+      Colaboré en la integración de Laravel con una API de Django para que los investigadores pudieran entrenar y evaluar modelos desde la misma plataforma.
+    </td>
   </tr>
   <tr>
-    <td width="32%"><a href="capturas/store.webp"><img src="capturas/store.webp" width="100%" alt="Catálogo de la tienda de abarrotes"></a></td>
-    <td><strong>Store · <a href="https://github.com/Armandogma/Store">Ver código</a></strong><br>
-    Interfaz de una tienda de abarrotes. El carrito recalcula el subtotal al cambiar cantidades o eliminar artículos.</td>
+    <td width="34%"><a href="capturas/inventarios-erp.webp"><img src="capturas/inventarios-erp.webp" width="100%" alt="Inicio del sistema de inventarios y ventas"></a></td>
+    <td>
+      <strong>Inventarios y ventas</strong><br>
+      Diseñé la API en Node.js y el modelo de datos en PostgreSQL para controlar existencias por sucursal, registrar ventas por usuario y emitir facturas.
+    </td>
+  </tr>
+  <tr>
+    <td width="34%"><a href="capturas/dermascan2.webp"><img src="capturas/dermascan2.webp" width="100%" alt="Formulario de inicio del prototipo dermatológico"></a></td>
+    <td>
+      <strong>DermaScan 2.0</strong><br>
+      Colaboré con Gareth99 en un prototipo académico que combina fotografías de piel y antecedentes mediante React, Flask y TensorFlow. Sin validación clínica.
+    </td>
+  </tr>
+  <tr>
+    <td width="34%"><a href="capturas/project-ecommerce.webp"><img src="capturas/project-ecommerce.webp" width="100%" alt="Panel de inventario con productos de prueba"></a></td>
+    <td>
+      <strong>Project-Ecommerce</strong><br>
+      En colaboración con Gareth99, trabajé en un panel de PHP y MariaDB que permite actualizar precios y localizar productos con pocas existencias.
+    </td>
+  </tr>
+  <tr>
+    <td width="34%"><a href="capturas/store.webp"><img src="capturas/store.webp" width="100%" alt="Catálogo de abarrotes por departamento"></a></td>
+    <td>
+      <strong>Store</strong><br>
+      Colaboré con Gareth99 en una tienda de abarrotes. El carrito en jQuery recalcula el subtotal al cambiar cantidades o eliminar artículos.<br>
+      <a href="https://github.com/Armandogma/Store">Repositorio</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="34%"><a href="capturas/aecc-mlops.webp"><img src="capturas/aecc-mlops.webp" width="100%" alt="Pruebas de carga y tiempos de respuesta en Grafana"></a></td>
+    <td>
+      <strong>AECC MLOps</strong><br>
+      Distribuí solicitudes de inferencia entre servicios de FastAPI con Redis y Docker. Medí la latencia bajo carga con Locust y Grafana.<br>
+      <a href="https://portafolio-armando-gma.vercel.app/files/dynamic-load-balancing-aecc.pdf">Artículo en PDF</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="34%"><a href="capturas/eeg.webp"><img src="capturas/eeg.webp" width="100%" alt="Resultados exploratorios en CHB-MIT con 114 de 168 crisis detectadas"></a></td>
+    <td>
+      <strong>Detección de crisis en EEG continuo</strong><br>
+      Evalué una red TCN–GRU con señales de CHB-MIT. Documenté la sensibilidad, las falsas alarmas y la demora de detección en un estudio exploratorio sin validación clínica.<br>
+      <a href="https://github.com/Armandogma/detector-eeg">Repositorio</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="34%"><a href="capturas/corte.webp"><img src="capturas/corte.webp" width="100%" alt="Simulación de piezas sobre una superficie irregular"></a></td>
+    <td>
+      <strong>Optimización del corte de piel</strong><br>
+      En equipo desarrollamos un simulador en Python para aprovechar mejor el material. Un algoritmo genético distribuye las piezas sin superponerlas.<br>
+      <a href="https://github.com/Gareth99/leather-nesting-brkga">Repositorio del equipo</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="34%"><a href="capturas/avandaro.webp"><img src="capturas/avandaro.webp" width="100%" alt="Cobertura de traslados en Valle de Bravo"></a></td>
+    <td>
+      <strong>Taxis Seguros Avándaro</strong><br>
+      Desarrollé un sitio en Next.js para consultar la cobertura, elegir una ruta y solicitar un traslado en Valle de Bravo y Avándaro.<br>
+      <a href="https://taxis-seguros-avandaro.vercel.app/">Ver sitio</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="34%"><a href="capturas/nexo.webp"><img src="capturas/nexo.webp" width="100%" alt="Editor de producción con un ejemplo de video educativo"></a></td>
+    <td>
+      <strong>Nexo Studio</strong><br>
+      Creé una herramienta local en Python que convierte una idea en un guion de cuatro escenas y reúne imágenes, narración y subtítulos en un video.
+    </td>
+  </tr>
+  <tr>
+    <td width="34%"><a href="capturas/agentes.webp"><img src="capturas/agentes.webp" width="100%" alt="Salida del verificador de referencias al consultar un DOI en Crossref"></a></td>
+    <td>
+      <strong>Automatización de tareas con agentes</strong><br>
+      Organicé flujos de investigación y desarrollo con plantillas y scripts de Python. Uno de ellos consulta Crossref para verificar el título y los autores de una referencia por su DOI.
+    </td>
+  </tr>
+  <tr>
+    <td width="34%"><a href="capturas/jakarta-ee.webp"><img src="capturas/jakarta-ee.webp" width="100%" alt="Catálogo de productos y exportación de informes"></a></td>
+    <td>
+      <strong>WebApp Jakarta EE</strong><br>
+      Implementé un catálogo en Java con Servlets y sesiones HTTP. Permite buscar productos y exportar informes en JSON y Excel.<br>
+      <a href="https://github.com/Armandogma/webapp_Jakarta">Repositorio</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="34%"><a href="capturas/analizador.webp"><img src="capturas/analizador.webp" width="100%" alt="Editor de Java Swing con código de ejemplo y panel de salida"></a></td>
+    <td>
+      <strong>Analizador sintáctico</strong><br>
+      En equipo diseñamos un prototipo de escritorio en Java Swing para practicar el análisis de palabras reservadas. La interfaz separa el código de entrada del panel de resultados.<br>
+      <a href="https://github.com/Armandogma/Analizador-sintactico">Repositorio</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="34%"><a href="capturas/portafolio.webp"><img src="capturas/portafolio.webp" width="100%" alt="Página de proyectos y trayectoria profesional"></a></td>
+    <td>
+      <strong>Portafolio personal</strong><br>
+      Construí mi portafolio con Laravel y Three.js. Los filtros y las capturas ampliables permiten explorar mi trabajo por área, desde interfaces web hasta aprendizaje automático.<br>
+      <a href="https://portafolio-armando-gma.vercel.app/#proyectos">Ver sitio</a>
+    </td>
   </tr>
 </table>
-
-El código de DermaScan y de mi versión de Project-Ecommerce se mantiene privado. Puedes abrir las capturas para ver las interfaces completas.
-
-### Laboratorio y trabajo en equipo
-
-<table>
-  <tr>
-    <td width="32%"><a href="capturas/memla-ml.webp"><img src="capturas/memla-ml.webp" width="100%" alt="Fases de un experimento en la plataforma MEMLA"></a></td>
-    <td><strong>MEMLA · Laboratorio de IA del ITSM</strong><br>
-    Colaboré en la conexión de la plataforma Laravel con un microservicio en Django para automatizar el entrenamiento y la evaluación de modelos.</td>
-  </tr>
-  <tr>
-    <td width="32%"><a href="capturas/corte.webp"><img src="capturas/corte.webp" width="100%" alt="Simulador de distribución de piezas para el corte de piel"></a></td>
-    <td><strong>Optimización del corte de piel</strong><br>
-    En equipo desarrollamos un simulador que muestra cómo un algoritmo genético distribuye piezas circulares y rectangulares sin que se superpongan.</td>
-  </tr>
-</table>
-
-## Investigación y datos
-
-**[Detección de crisis en EEG continuo](https://github.com/Armandogma/detector-eeg)**
-
-Estudié cómo detectar eventos en las señales de la base CHB-MIT con una red TCN–GRU y una segunda rama que analiza ventanas más cortas. El repositorio recoge el método, el cuaderno de experimentos y sus limitaciones. Es un estudio exploratorio sin validación clínica.
-
-<table>
-  <tr>
-    <td width="32%"><a href="capturas/aecc-mlops.webp"><img src="capturas/aecc-mlops.webp" width="100%" alt="Panel de cargas y tiempos de respuesta de AECC MLOps"></a></td>
-    <td><strong>AECC MLOps · <a href="https://portafolio-armando-gma.vercel.app/files/dynamic-load-balancing-aecc.pdf">Artículo en PDF</a></strong><br>
-    Distribuí solicitudes de inferencia entre servicios de FastAPI con Redis y Docker. Medí los tiempos de respuesta bajo carga con Locust y Grafana.</td>
-  </tr>
-  <tr>
-    <td width="32%"><a href="capturas/wattsense.webp"><img src="capturas/wattsense.webp" width="100%" alt="Panel de consumo eléctrico de WattSense"></a></td>
-    <td><strong>WattSense · <a href="https://github.com/Armandogma/wattsense">Ver código</a> · <a href="https://portafolio-armando-gma.vercel.app/files/wattsense-presentacion.pptx">Presentación</a></strong><br>
-    Un ESP32 envía lecturas eléctricas a una aplicación Flask. El panel muestra el consumo en tiempo real y permite consultar su evolución.</td>
-  </tr>
-</table>
-
-## Aplicaciones y herramientas
-
-<table>
-  <tr>
-    <td width="32%"><a href="capturas/inventarios-erp.webp"><img src="capturas/inventarios-erp.webp" width="100%" alt="Portada del sistema de inventarios y ventas"></a></td>
-    <td><strong>Inventarios y ventas</strong><br>
-    Aplicación para gestionar existencias por sucursal, registrar ventas por usuario y emitir facturas. Desarrollé la API en Node.js y el modelo de datos en PostgreSQL.</td>
-  </tr>
-  <tr>
-    <td width="32%"><a href="capturas/jakarta-ee.webp"><img src="capturas/jakarta-ee.webp" width="100%" alt="Catálogo de productos y exportación de informes"></a></td>
-    <td><strong>WebApp Jakarta EE · <a href="https://github.com/Armandogma/webapp_Jakarta">Ver código</a></strong><br>
-    Aplicación Java con Servlets y Maven para consultar productos, gestionar sesiones HTTP y exportar reportes en JSON y XLS.</td>
-  </tr>
-</table>
-
-- **[Analizador sintáctico](https://github.com/Armandogma/Analizador-sintactico)**. Aplicación académica en Java Swing para explorar el análisis léxico, sintáctico y semántico.
-- **Nexo Studio**. Herramienta local que convierte una idea en un video breve con guion, imágenes, voz y subtítulos.
-- **Automatización de tareas con agentes**. Guías, plantillas y scripts de verificación para organizar proyectos de software e investigación.
 
 ---
 
-[Conversemos sobre tu proyecto](https://portafolio-armando-gma.vercel.app/#contacto) · [Conoce el estudio](https://morphorz-evo-solutions.com/#estudio)
+[Contacto profesional](https://portafolio-armando-gma.vercel.app/#contacto) · [Conoce al equipo de Morphorz](https://morphorz-evo-solutions.com/#estudio)
