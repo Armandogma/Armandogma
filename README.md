@@ -3,7 +3,9 @@
   <img src="capturas/portada.webp" width="100%" alt="Luis Armando Guadarrama Osorio, ingeniero en Sistemas Computacionales">
 </picture>
 
-Soy desarrollador **full-stack** y formo parte de **Morphorz**. Uso Python y JavaScript para crear aplicaciones web, desde juegos educativos hasta paneles de consumo eléctrico en tiempo real.
+**Ingeniero en Sistemas Computacionales Junior** con experiencia práctica en desarrollo de software empresarial, optimización de sistemas e integración de servicios web en entornos corporativos.
+
+Especializado en la construcción de soluciones escalables, orientadas a negocio, con enfoque en eficiencia operativa, calidad del código y metodologías ágiles. Capaz de integrarse rápidamente a equipos multidisciplinarios y aportar valor desde el primer día.
 
 [Portafolio](https://portafolio-armando-gma.vercel.app/) · [Contacto](https://portafolio-armando-gma.vercel.app/#contacto)
 
@@ -12,10 +14,10 @@ Soy desarrollador **full-stack** y formo parte de **Morphorz**. Uso Python y Jav
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="capturas/tedy.webp"><img src="capturas/tedy.webp" width="100%" alt="Juegos y acceso para familias y escuelas en TeDyAprende"></a><br>
-      <strong>TeDyAprende</strong><br>
-      Creé juegos educativos con narración y un panel en Flask. Los reportes en PDF permiten a familias y docentes seguir el avance de cada niño.<br>
-      <a href="https://te-dy-aprende.vercel.app/">Ver sitio</a>
+      <a href="capturas/portafolio.webp"><img src="capturas/portafolio.webp" width="100%" alt="Página de proyectos y trayectoria profesional"></a><br>
+      <strong>Portafolio personal</strong><br>
+      Construí mi portafolio con Laravel y Three.js. Los filtros y las capturas ampliables permiten explorar mi trabajo por área, desde interfaces web hasta aprendizaje automático.<br>
+      <a href="https://portafolio-armando-gma.vercel.app/#proyectos">Ver sitio</a>
     </td>
     <td width="50%" valign="top">
       <a href="capturas/morphorz.webp"><img src="capturas/morphorz.webp" width="100%" alt="Emblema tridimensional del estudio Morphorz"></a><br>
@@ -27,6 +29,14 @@ Soy desarrollador **full-stack** y formo parte de **Morphorz**. Uso Python y Jav
 </table>
 
 <table>
+  <tr>
+    <td width="34%"><a href="capturas/tedy.webp"><img src="capturas/tedy.webp" width="100%" alt="Juegos y acceso para familias y escuelas en TeDyAprende"></a></td>
+    <td>
+      <strong>TeDyAprende</strong><br>
+      Creé juegos educativos con narración y un panel en Flask. Los reportes en PDF permiten a familias y docentes seguir el avance de cada niño.<br>
+      <a href="https://te-dy-aprende.vercel.app/">Ver sitio</a>
+    </td>
+  </tr>
   <tr>
     <td width="34%"><a href="capturas/wattsense.webp"><img src="capturas/wattsense.webp" width="100%" alt="Panel con lecturas eléctricas y evolución del consumo"></a></td>
     <td>
@@ -131,14 +141,6 @@ Soy desarrollador **full-stack** y formo parte de **Morphorz**. Uso Python y Jav
       <strong>Analizador sintáctico</strong><br>
       En equipo diseñamos un prototipo de escritorio en Java Swing para practicar el análisis de palabras reservadas. La interfaz separa el código de entrada del panel de resultados.<br>
       <a href="https://github.com/Armandogma/Analizador-sintactico">Repositorio</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="34%"><a href="capturas/portafolio.webp"><img src="capturas/portafolio.webp" width="100%" alt="Página de proyectos y trayectoria profesional"></a></td>
-    <td>
-      <strong>Portafolio personal</strong><br>
-      Construí mi portafolio con Laravel y Three.js. Los filtros y las capturas ampliables permiten explorar mi trabajo por área, desde interfaces web hasta aprendizaje automático.<br>
-      <a href="https://portafolio-armando-gma.vercel.app/#proyectos">Ver sitio</a>
     </td>
   </tr>
 </table>
