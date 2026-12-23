@@ -1,8 +1,11 @@
-![Luis Armando Guadarrama Osorio, ingeniero en Sistemas Computacionales](capturas/portada.webp)
+<picture>
+  <source media="(max-width: 640px)" srcset="capturas/portada-movil.webp">
+  <img src="capturas/portada.webp" width="100%" alt="Luis Armando Guadarrama Osorio, ingeniero en Sistemas Computacionales">
+</picture>
 
-Desarrollo aplicaciones web, desde juegos educativos hasta sistemas de monitoreo eléctrico. Formo parte de **Morphorz** y colaboré en el Laboratorio de Inteligencia Artificial del **ITSM**, donde automaticé parte del entrenamiento y la evaluación de modelos.
+Desarrollo aplicaciones web, desde juegos educativos hasta sistemas de monitoreo eléctrico. Formo parte de **Morphorz** y colaboré en el Laboratorio de Inteligencia Artificial del **ITSM**.
 
-[Portafolio](https://portafolio-armando-gma.vercel.app/) · [Colaboraciones](#colaboraciones) · [Investigación](#investigación-y-datos) · [Contacto](https://portafolio-armando-gma.vercel.app/#contacto)
+[Portafolio](https://portafolio-armando-gma.vercel.app/) · [Colaboraciones](#user-content-colaboraciones) · [Investigación](#user-content-investigación-y-datos)
 
 ## Sitios en Vercel
 
