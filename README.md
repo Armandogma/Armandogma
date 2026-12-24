@@ -82,14 +82,6 @@ Especializado en la construcción de soluciones escalables, orientadas a negocio
     </td>
   </tr>
   <tr>
-    <td width="34%"><a href="capturas/recetas-geriatricas.webp"><img src="capturas/recetas-geriatricas.webp" width="100%" alt="Inicio de Recetas Geriátricas, revisión de una imagen ficticia con datos ocultos y búsqueda de farmacias"></a></td>
-    <td>
-      <a id="recetas-geriatricas"></a><strong>Recetas Geriátricas</strong><br>
-      Colaboré en un asistente para personas mayores. El sistema usa RapidOCR para ocultar datos personales detectados en fotos de recetas y FastAPI para calcular rutas entre farmacias de Misantla.<br>
-      <a href="https://portafolio-armando-gma.vercel.app/#recetas-geriatricas">Ver en el portafolio</a>
-    </td>
-  </tr>
-  <tr>
     <td width="34%"><a href="capturas/aecc-mlops.webp"><img src="capturas/aecc-mlops.webp" width="100%" alt="Pruebas de carga y tiempos de respuesta en Grafana"></a></td>
     <td>
       <strong>AECC MLOps</strong><br>
@@ -149,6 +141,14 @@ Especializado en la construcción de soluciones escalables, orientadas a negocio
       <strong>Analizador sintáctico</strong><br>
       En equipo diseñamos un prototipo de escritorio en Java Swing para practicar el análisis de palabras reservadas. La interfaz separa el código de entrada del panel de resultados.<br>
       <a href="https://github.com/Armandogma/Analizador-sintactico">Repositorio</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="34%"><a href="capturas/recetas-geriatricas.webp"><img src="capturas/recetas-geriatricas.webp" width="100%" alt="Inicio de Recetas Geriátricas, revisión de una imagen ficticia con datos ocultos y búsqueda de farmacias"></a></td>
+    <td>
+      <a id="recetas-geriatricas"></a><strong>Recetas Geriátricas</strong><br>
+      Colaboré en un asistente para personas mayores. El sistema usa RapidOCR para ocultar datos personales detectados en fotos de recetas y FastAPI para calcular rutas entre farmacias de Misantla.<br>
+      <a href="https://portafolio-armando-gma.vercel.app/#recetas-geriatricas">Ver en el portafolio</a>
     </td>
   </tr>
 </table>
